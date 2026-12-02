@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML5 Test Page</title>
+  <style>
+    body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+    header, section, footer { margin-bottom: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 1rem; }
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    th { background-color: #f4f4f4; }
+    .form-group { margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>HTML5 Test Page</h1>
+    <p>A sample document to test basic HTML elements, forms, tables, and JavaScript.</p>
+    <nav>
+      <a href="#typography">Typography</a> |
+      <a href="#lists">Lists</a> |
+      <a href="#tables">Tables</a> |
+      <a href="#forms">Forms</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Typography & Inline Elements -->
+    <section id="typography">
+      <h2>Typography &amp; Text Formatting</h2>
+      <h3>Subheading Level 3</h3>
+      <p>
+        This is a standard paragraph with <strong>bold text</strong>, <em>italic text</em>, 
+        <u>underlined text</u>, and <code>inline code</code>. Here is a 
+        <a href="https://example.com" target="_blank" rel="noopener">sample external link</a>.
+      </p>
+      <blockquote>
+        "This is a blockquote element used for longer quotations."
+      </blockquote>
+    </section>
+
+    <!-- Lists -->
+    <section id="lists">
+      <h2>Lists</h2>
+      <ul>
+        <li>Unordered list item 1</li>
+        <li>Unordered list item 2</li>
+      </ul>
+      <ol>
+        <li>Ordered list item 1</li>
+        <li>Ordered list item 2</li>
+      </ol>
+    </section>
+
+    <!-- Tables -->
+    <section id="tables">
+      <h2>Sample Table</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Item Name</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>001</td>
+            <td>Alpha Component</td>
+            <td>Active</td>
+          </tr>
+          <tr>
+            <td>002</td>
+            <td>Beta Module</td>
+            <td>Pending</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Forms & Interactive Elements -->
+    <section id="forms">
+      <h2>Form Elements</h2>
+      <form onsubmit="event.preventDefault(); alert('Form submitted!');">
+        <div class="form-group">
+          <label for="text-input">Text Input:</label><br>
+          <input type="text" id="text-input" placeholder="Enter sample text" required>
+        </div>
+
+        <div class="form-group">
+          <label for="select-box">Dropdown Select:</label><br>
+          <select id="select-box">
+            <option value="opt1">Option 1</option>
+            <option value="opt2">Option 2</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label><input type="checkbox" checked> Sample Checkbox</label><br>
+          <label><input type="radio" name="radio-group" checked> Radio A</label>
+          <label><input type="radio" name="radio-group"> Radio B</label>
+        </div>
+
+        <div class="form-group">
+          <label for="textarea">Textarea:</label><br>
+          <textarea id="textarea" rows="3" placeholder="Write a message..."></textarea>
+        </div>
+
+        <button type="submit">Submit Test</button>
+        <button type="button" onclick="document.getElementById('js-output').textContent = 'Button clicked at ' + new Date().toLocaleTimeString();">
+          Test JS Click
+        </button>
+        <p id="js-output"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 HTML Test Page. Ready for local or server testing.</p>
+  </footer>
+
+</body>
+</html>
